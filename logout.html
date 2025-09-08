@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Logged Out</title>
+  <link rel="stylesheet" href=""> <!-- Optional: reuse your main styles -->
+  <style>
+    body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url("o.jpg"); /* ✔️ Replace with your image */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+
+    .container {
+      display: flex;
+      max-width: 900px;
+      width: 90%;
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .image-side {
+      flex: 1;
+      background: url("log\ out.jpg") center/cover no-repeat; /* Change image name here */
+
+    }
+    .image-side {
+  flex: 1;
+  background-color: #eaeaea; /* Light background to frame the image */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.image-side img {
+  max-width: 60%;
+  max-height: 300px; /* Adjust this to control image height */
+  object-fit: contain;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+
+    .logout-box {
+      flex: 1;
+      padding: 60px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .logout-box h2 {
+      font-size: 36px;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .logout-button {
+      margin-top: 40px;
+      display: inline-block;
+      padding: 18px 30px;
+      font-size: 20px;
+      text-decoration: none;
+      color: white;
+      background-color: #007bff;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+    }
+
+    .logout-button:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .image-side {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+  <div class="image-side"></div> <!-- 🔸 You can place any side image here -->
+  
+  <div class="logout-box">
+    <h2>You have been successfully logged out.</h2>
+    <a href="index.html" class="logout-button">Log Out</a>
+  </div>
+</div>
+
+</body>
+</html>

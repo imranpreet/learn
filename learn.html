@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LMS Dashboard</title>
+  <link rel="stylesheet" href="learn.css" />
+</head>
+<body>
+
+ <header class="header">
+  <div class="header-content">
+    <h1>My Learning Hub</h1>
+    <nav>
+  <ul class="nav-links">
+    <li><a href="index.html">Login</a></li>
+    <li><a href="indexs.html">Courses</a></li>
+    <li><a href="announce.html">Announcements</a></li>
+    <li><a href="logout.html">Logout</a></li> <!-- 🔴 Added this -->
+  </ul>
+</nav>
+
+  </div>
+</header>
+
+
+  <main>
+  <section class="section overview">
+    <div class="overview-box" onclick="location.href='#courses'">
+      <img src="image.jpg" alt ="Courses Icon" class="overview-img" />
+      <h2>📚 Courses</h2>
+      <p>Explore our latest and trending courses</p>
+    </div>
+
+    <div class="overview-box" onclick="location.href='#announcements'">
+      <img src="aa.jpeg" alt="Announcements Icon" class="overview-img" />
+      <h2>📢 Announcements</h2>
+      <p>Stay updated with news and alerts</p>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="footer">
+    <p>© 2025 My LMS. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

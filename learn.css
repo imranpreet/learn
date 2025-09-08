@@ -1,0 +1,133 @@
+/* Reset and Base Styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: white;     /* Dark green background */
+  color: #e8f5e9;          /* Light green text */
+  line-height: 1.6;
+}
+
+/* Header Section */
+.header {
+  background-image: url(kk.webp);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 40px 20px;
+  min-height: 400px;
+  box-shadow: 0 4px 6px rgba(0, 50, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.header-content {
+  background-color: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 15px;
+  max-width: 600px;
+  width: 100%;
+}
+
+.header h1 {
+  font-size: 3.5rem;
+  color: white;  /* Soft green text */
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Navigation */
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px 0;
+}
+
+.nav-links li a {
+  color: #0b3d0b;
+  background-color: #a5d6a7;  /* Light green button */
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 50, 0, 0.2);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  background-color: #66bb6a;  /* Darker green on hover */
+  color: white;
+  border: 1px solid white;
+}
+
+/* Section Layout */
+.section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Overview Boxes */
+.overview {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 80px 20px;
+}
+
+.overview-box {
+  background: #1b5e20;  /* Dark green box */
+  color: #e8f5e9;       /* Light green text */
+  border-radius: 16px;
+  padding: 50px 40px;
+  width: 320px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 255, 0, 0.1);
+}
+
+.overview-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(102, 187, 106, 0.4);
+}
+
+.overview-box h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.overview-box p {
+  font-size: 1.1rem;
+  line-height: 1.5;
+
+} 
+.overview-img {
+  width: 250px;
+  height: 200px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #2e7d32;  /* Medium dark green */
+  color: white;
+  margin-top: 50px;
+}
